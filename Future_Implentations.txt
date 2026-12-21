@@ -1,0 +1,60 @@
+Good Next Features
+
+    1. Search with Enter key
+          Let the user type in the search bar and press Enter instead of clicking the button.
+          Practice: keyboard events, shared header logic.
+
+    2. Keep the search text in the search bar
+          If URL is amazon.html?search=socks, make the input show socks.
+          Practice: reading URL params, setting input .value.
+
+    3. Show “No products found”
+          If search returns zero products, render a message instead of an empty grid.
+          Practice: conditionals and user feedback.
+
+    4. Sort products
+        Add options like:
+
+          Price: low to high
+          Price: high to low
+          Rating: high to low
+          Practice: arrays, .sort(), state from dropdowns.
+      
+    5. Filter by category/keyword
+          Add buttons like Kitchen, Apparel, Footwear, Bathroom.
+          Practice: filtering arrays and combining filters with search.
+
+    6. Clear search button
+          Add a small clear button that returns to amazon.html with no search param.
+          Practice: URL navigation and UI states.
+
+    7. Quantity validation
+          Prevent invalid quantities on checkout update. Show a small message if quantity is too high/low.
+          Practice: validation, conditionals, DOM messages.
+
+    8. Empty cart page state
+          If cart is empty, show a friendly empty-cart message and link back to shopping.
+          Practice: conditional rendering.
+
+    9. Remove order button
+          Add a way to remove/cancel an order from the orders page.
+          Practice: localStorage updates, array filtering, re-rendering.
+
+    10. Better tracking status
+    Instead of only progress percent, show:
+
+        “Preparing”
+        “Shipped”
+        “Delivered”
+        “Arrives tomorrow”
+        “Delivered today”
+        Practice: date logic with DayJS.
+
+Best Learning Path
+I’d do these next:
+
+  1. Enter key search
+  2. Keep search text in the input
+  3. No products found message
+  4. Sort products
+  5. Filter by category
